@@ -1,0 +1,17 @@
+# Секреты и локальные данные — НИКОГДА не коммитим
+.env
+data.json
+
+# Виртуальное окружение Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Логи бота
+bot.log
+bot.out.log
+bot.err.log
+
+# Служебное
+.DS_Store
